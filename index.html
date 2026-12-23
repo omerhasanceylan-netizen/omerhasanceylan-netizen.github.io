@@ -1,5 +1,225 @@
-navo-hosting/
-└── public/
-    ├── index.html
-    └── downloads/
-        └── NovaOS-1.1-Curry-EasterEgg.apk
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navo — NovaOS Technologies</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --primary: #1a73e8;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #d1d5db;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 14px 20px;
+      border-bottom: 4px solid var(--primary);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .brand {
+      font-size: 1.3rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      background: var(--primary);
+      font-size: 0.72rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      margin-left: 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    nav a:hover { color: #60a5fa; }
+    .container {
+      max-width: 960px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    .hero {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      text-align: center;
+    }
+    .navo-avatar {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 12px;
+      background: #e0f2fe;
+      border: 3px solid var(--primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+    }
+    .hero h1 { margin: 0; font-size: 1.8rem; }
+    h2.section-title {
+      margin: 32px 0 14px;
+      font-size: 1.25rem;
+      border-left: 5px solid var(--primary);
+      padding-left: 10px;
+    }
+    .dir-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 12px;
+    }
+    .dir-item {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 12px;
+      text-align: center;
+      text-decoration: none;
+      color: var(--text);
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    .dir-item:hover {
+      transform: translateY(-3px);
+      border-color: var(--primary);
+    }
+    .dir-icon { font-size: 2rem; display: block; margin-bottom: 6px; }
+    .dir-path {
+      font-family: monospace;
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.95rem;
+    }
+    .apk-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .apk-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .apk-card h3 { margin: 0 0 6px; font-size: 1.1rem; }
+    .apk-meta { font-size: 0.8rem; color: var(--muted); margin-bottom: 12px; }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: #1557b0; }
+    .btn-disabled { background: #e5e7eb; color: #9ca3af; pointer-events: none; }
+    footer {
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">🐱 Navo <span class="badge">NovaOS Technologies</span></div>
+  <nav>
+    <a href="#games">/games</a>
+    <a href="#merch">/merch</a>
+  </nav>
+</header>
+
+<div class="container">
+  <section class="hero">
+    <div class="navo-avatar">🐱</div>
+    <h1>Navo</h1>
+  </section>
+
+  <h2 class="section-title" id="games">/games</h2>
+  <div class="apk-list">
+    <div class="apk-card">
+      <div>
+        <h3>🍛 NovaOS 1.1 Curry — Cat Controls</h3>
+        <div class="apk-meta">1.1.0 • Egger McEggFace • arm64-v8a + armeabi-v7a</div>
+      </div>
+      <a href="NovaOS-1.1-Curry-EasterEgg.apk" class="btn btn-primary">⬇ APK İndir</a>
+    </div>
+
+    <div class="apk-card">
+      <div>
+        <h3>🍔 NovaOS 1.0 Burger — Burger Land</h3>
+        <div class="apk-meta">1.0.0 • Flappy NovaOS</div>
+      </div>
+      <a href="#" class="btn btn-disabled">Yakında</a>
+    </div>
+
+    <div class="apk-card">
+      <div>
+        <h3>🥟 NovaOS 1.5 Empanada</h3>
+        <div class="apk-meta">1.5.0</div>
+      </div>
+      <a href="#" class="btn btn-disabled">Yakında</a>
+    </div>
+  </div>
+
+  <h2 class="section-title" id="merch">/merch</h2>
+  <div class="dir-grid">
+    <a href="#shirts" class="dir-item">
+      <span class="dir-icon">👕</span>
+      <div class="dir-path">/shirts</div>
+    </a>
+    <a href="#toys" class="dir-item">
+      <span class="dir-icon">🧸</span>
+      <div class="dir-path">/toys</div>
+    </a>
+    <a href="#pins" class="dir-item">
+      <span class="dir-icon">📌</span>
+      <div class="dir-path">/pins</div>
+    </a>
+    <a href="#stickers" class="dir-item">
+      <span class="dir-icon">🏷️</span>
+      <div class="dir-path">/stickers</div>
+    </a>
+    <a href="#cups" class="dir-item">
+      <span class="dir-icon">☕</span>
+      <div class="dir-path">/cups</div>
+    </a>
+  </div>
+</div>
+
+<footer>
+  <strong>NovaOS Technologies</strong> • Powered by Android™ • Apps7
+</footer>
+
+</body>
+</html>
